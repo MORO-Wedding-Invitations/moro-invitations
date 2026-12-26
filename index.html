@@ -1,0 +1,12 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MORO | Wedding Invitations</title><link rel="icon" href="logo.jpg">
+<style>body{margin:0 auto;max-width:640px;padding:24px 16px;font-family:Tahoma,sans-serif;text-align:center;background:#fbf7f0;color:#5b1726}
+input{font:inherit;padding:12px;border:1px solid #b4935a;border-radius:10px;width:40%}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}button{font:inherit;border:1px solid #b4935a;border-radius:14px;background:#fff;padding:8px;cursor:pointer;color:inherit}img{width:100%;border-radius:8px;display:block;margin-bottom:8px}
+#wa{display:inline-block;background:#5b1726;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none}body{background:#000;color:#e6ddd2}html{background:#000}input,button{background:#111;color:#e6ddd2;border-color:#a89c8e}#wa{background:#d9cfc2;color:#000}</style>
+<img src="logo.jpg" alt="MORO Wedding Invitations" style="width:220px;margin:auto"><p>اكتبوا اساميكم واختاروا التصميم اللي يعجبكم</p>
+<input id="g" placeholder="اسم العريس" maxlength="20" aria-label="اسم العريس"> <input id="b" placeholder="اسم العروسة" maxlength="20" aria-label="اسم العروسة">
+<div class="g"><button data-p="d1.html"><img src="t1.jpg" alt=""><span>الظرف النبيتي</span></button><button data-p="d2.html"><img src="t2.jpg" alt=""><span>باب الجنينة</span></button><button data-p="d3.html"><img src="t3.jpg" alt=""><span>القطيفة الملكي</span></button><button data-p="d4.html"><img src="t4.jpg" alt=""><span>الدانتيل الأبيض</span></button></div><a id="wa">اطلب دعوتك على إنستجرام</a>
+<script>
+document.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>location.href=x.dataset.p+'?'+new URLSearchParams({g:g.value,b:b.value}));
+wa.href='https://ig.me/m/moro_wedding_invitations';
+</script></html>
