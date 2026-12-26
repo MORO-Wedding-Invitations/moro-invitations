@@ -30,7 +30,7 @@ a{display:inline-block;background:linear-gradient(120deg,#a8232f,#6d101c);border
 <a href="https://ig.me/m/moro_wedding_invitations">اطلب دعوتك على إنستجرام</a>
 </main>
 <script>
-['ليلة ملكية · Royal Bordeaux','بوابة الياسمين · Jasmine Gate','سهرة السلطان · Midnight Velvet','لؤلؤة العروس · Pearl Lace'].forEach((n,i)=>{const x=document.createElement('button');x.innerHTML=`<img src="t${i+1}.jpg" alt="">${n}`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
+['ليلة ملكية · Royal Bordeaux','بوابة الياسمين · Jasmine Gate','سهرة السلطان · Midnight Velvet','لؤلؤة العروس · Pearl Lace','ليالي الأندلس · Andalusian Nights'].forEach((n,i)=>{const x=document.createElement('button');x.innerHTML=`<img src="t${i+1}.jpg" alt="">${n}`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
 document.querySelector('.lights').innerHTML='<i></i>'.repeat(14);
 const left=Math.ceil((new Date(2027,0,1)-Date.now())/864e5);cd.textContent=left>0?`🎆 فاضل ${left} أيام على 2027`:'🎆 سنة جديدة سعيدة';
 for(let i=0;i<28;i++){const f=document.createElement('span');f.className='s';f.textContent='❄';f.style.cssText=`right:${Math.random()*100}%;font-size:${8+Math.random()*12}px;opacity:${.3+Math.random()*.5};animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(f)}
