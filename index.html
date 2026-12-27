@@ -30,7 +30,7 @@ a{display:inline-block;background:linear-gradient(120deg,#a8232f,#6d101c);border
 <a href="https://ig.me/m/moro_wedding_invitations">اطلب دعوتك على إنستجرام</a>
 </main>
 <script>
-['ليلة ملكية · Royal Bordeaux','بوابة الياسمين · Jasmine Gate','سهرة السلطان · Midnight Velvet','لؤلؤة العروس · Pearl Lace','ليالي الأندلس · Andalusian Nights'].forEach((n,i)=>{const x=document.createElement('button');x.innerHTML=`<img src="t${i+1}.jpg" alt=""><b>${n}</b>`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
+['ليلة ملكية · Royal Bordeaux','بوابة الياسمين · Jasmine Gate','سهرة السلطان · Midnight Velvet','لؤلؤة العروس · Pearl Lace','ليالي الأندلس · Andalusian Nights','الستار الأحمر · Red Curtain','الختم الذهبي · Golden Seal','دانتيل وشرايط · Lace & Ribbons'].forEach((n,i)=>{const x=document.createElement('button');x.innerHTML=`<img src="t${i+1}.jpg" alt=""><b>${n}</b>`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
 {let w='',k=0;for(let s=0;s<4;s++){const x=s*100;w+=`<path d="M${x} 6Q${x+50} 46 ${x+100} 6" fill="none" stroke="#24493a" stroke-width="1.6"/>`;
 for(const t of [.2,.4,.6,.8]){const bx=x+100*t,by=6+80*t*(1-t),c=['#f2b73f','#b32634','#2f7d57','#f7e3a8'][k%4];
 w+=`<g transform="translate(${bx} ${by})"><rect x="-2" width="4" height="5" fill="#8a6a22"/><path class="bulb" style="color:${c};animation-delay:${(k++%5)*.35}s" fill="currentColor" d="M0 4C6 9 6 17 0 19C-6 17-6 9 0 4Z"/></g>`}
