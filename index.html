@@ -34,4 +34,17 @@ a{display:inline-block;background:linear-gradient(120deg,#a8232f,#6d101c);border
 document.querySelector('.lights').innerHTML='<i></i>'.repeat(14);
 const left=Math.ceil((new Date(2027,0,1)-Date.now())/864e5);cd.textContent=left>0?`🎆 فاضل ${left} أيام على 2027`:'🎆 سنة جديدة سعيدة';
 for(let i=0;i<28;i++){const f=document.createElement('span');f.className='s';f.textContent='❄';f.style.cssText=`right:${Math.random()*100}%;font-size:${8+Math.random()*12}px;opacity:${.3+Math.random()*.5};animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(f)}
-</script></body></html>
+</script><style id="lgc">.lg{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:30;font:700 13px sans-serif;padding:6px 12px;border-radius:20px;border:1px solid #c9a45c;background:#000b;color:#fff;cursor:pointer;margin:0;width:auto}</style>
+<script id="lg">(()=>{const D={"دعوة فرح": "Wedding Invitation", "و": "&", "برنامج السهرة": "Evening Program", "استقبال المعازيم، 7:00": "Guest reception, 7:00", "دخول العروسين، 8:00": "Couple’s entrance, 8:00", "كتب الكتاب، 8:30": "Katb El-Ketab, 8:30", "العشاء، 10:00": "Dinner, 10:00", "لحظات من حكايتنا": "Moments of our story", "صورة": "Photo", "مكان الحفل": "Venue", "افتح الخريطة": "Open map", "هتشرفونا؟": "Will you join us?", "اسمك": "Your name", "هحضر": "I will attend", "مش هقدر": "Can’t make it", "المس لفتح الدعوة": "Tap to open", "الروم: 21": "Ar-Rum: 21", "النهارده الفرح": "The wedding is today", "قاعة ام العروسه": "Om El Arousa Hall", "قاعة الفيروز": "Turquoise Hall", "قاعة اللؤلؤة": "Pearl Hall", "قاعة النخيل": "Palm Hall", "قاعة ليالي الفرح": "Layali El Farah Hall", "قاعة الأندلس": "Andalus Hall", "ياسين": "Yassin", "مريم": "Mariam", "كريم": "Karim", "سلمى": "Salma", "أحمد": "Ahmed", "نور": "Nour", "عمر": "Omar", "جنى": "Jana", "طارق": "Tarek", "فرح": "Farah", "MORO • نموذج": "MORO • Sample", "🎄 فرحتكم تبدأ مع السنة الجديدة ✨": "🎄 Your joy begins with the new year ✨", "اكتبوا اساميكم واختاروا التصميم اللي يعجبكم": "Type your names and pick a design", "اسم العريس": "Groom’s name", "اسم العروسة": "Bride’s name", "🎁 إزاي تطلب؟": "🎁 How to order", "جرّب اساميكم على التصميمات": "Try your names on the designs", "ابعتلنا اسم التصميم على إنستجرام": "Send us the design name on Instagram", "استلم لينك دعوتك وابعته لحبايبك": "Get your invitation link and share it", "اطلب دعوتك على إنستجرام": "Order on Instagram", "🎆 سنة جديدة سعيدة": "🎆 Happy New Year"};
+const keep=new Map();let L='ar';try{L=localStorage.getItem('lang')||'ar'}catch(e){}
+const tr=s=>{const k=s.trim();if(D[k])return s.replace(k,D[k]);let m;
+if(m=k.match(/^فاضل (\d+) يوم و(\d+) ساعة$/))return m[1]+' days and '+m[2]+' hours to go';
+if(m=k.match(/فاضل (\d+) أيام على 2027/))return '🎆 '+m[1]+' days until 2027';
+if(k.includes(' · '))return k.split(' · ')[1];return s};
+function set(l){L=l;try{localStorage.setItem('lang',l)}catch(e){}
+document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl';
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){if(/SCRIPT|STYLE/.test(n.parentNode.nodeName)||n.parentNode.classList.contains('lg'))continue;
+if(!keep.has(n))keep.set(n,n.data);n.data=l==='en'?tr(keep.get(n)):keep.get(n)}
+document.querySelectorAll('input').forEach(i=>{i.dataset.ar=i.dataset.ar||i.placeholder;i.placeholder=l==='en'?D[i.dataset.ar]||i.dataset.ar:i.dataset.ar})}
+const btn=document.createElement('button');btn.className='lg';btn.style.left='10px';btn.onclick=e=>{e.stopPropagation();set(L==='ar'?'en':'ar');btn.textContent=L==='ar'?'EN':'AR'};set(L);btn.textContent=L==='ar'?'EN':'AR';document.body.append(btn)})();</script></body></html>
