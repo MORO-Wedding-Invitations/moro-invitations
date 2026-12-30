@@ -1,45 +1,45 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MORO | Wedding Invitations</title><link rel="icon" href="logo.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}html{background:#07130f}
-body{margin:0;font-family:Tajawal,sans-serif;text-align:center;color:#f2e9da;background:radial-gradient(circle at 50% 0,#17382b,#07130f 60%);min-height:100vh}
-main{max-width:640px;margin:auto;padding:0 16px 40px}
-.lights{display:flex;justify-content:space-around;border-top:2px solid #456b52;overflow:hidden}
-.lights i{width:9px;height:14px;border-radius:50%;background:#ffd36b;box-shadow:0 0 12px 3px currentColor;color:#ffd36b;animation:bl 1.4s infinite alternate}
-.lights i:nth-child(3n){background:#e24a55;color:#e24a55;animation-delay:.5s}.lights i:nth-child(3n+1){background:#eef;color:#dde;animation-delay:.9s}
-@keyframes bl{to{opacity:.25}}
-.logo{width:190px;border-radius:50%;margin:24px auto 8px;display:block;border:2px solid #c9a45c;box-shadow:0 0 34px #c9a45c66}
-h1,h2{font-family:'Reem Kufi',sans-serif;font-weight:500;color:#e8c97c}h1{font-size:1.7rem;margin:12px 0}
-.cd{display:inline-block;border:1px solid #c9a45c;border-radius:30px;padding:8px 18px}
-input{font:inherit;width:46%;padding:13px;margin:2px;border-radius:30px;border:1px solid #c9a45c;background:#0004;color:#fff;text-align:center}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
-.g button{font:700 1rem Tajawal,sans-serif;color:#f2e9da;background:#ffffff0d;border:1px solid #c9a45c88;border-radius:120px 120px 16px 16px;padding:8px;cursor:pointer;transition:transform .25s}
-.g button:hover{transform:translateY(-6px)}.g img{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:112px 112px 10px 10px;display:block;margin-bottom:8px}
-ol{list-style:none;padding:0}li{padding:12px;margin:8px;border-radius:14px;background:#ffffff0d}
+<style>*{box-sizing:border-box}html{background:#f3ead9}
+body{margin:0;font-family:Tajawal,sans-serif;text-align:center;color:#2c3a31;background:radial-gradient(circle at 50% 0,#fffaf0,#f3ead9 55%,#e9dcc2);min-height:100vh}
+main{max-width:640px;margin:auto;padding:0 16px 40px}.lights{max-width:640px;margin:auto}
+.bulb{filter:drop-shadow(0 0 5px currentColor);animation:bl 1.6s infinite alternate}@keyframes bl{to{opacity:.45}}
+.logo{width:190px;border-radius:50%;margin:24px auto 8px;display:block;border:2px solid #c9a45c;box-shadow:0 8px 24px #0003}
+h1,h2{font-family:'Reem Kufi',sans-serif;font-weight:500;color:#1f4636}h1{font-size:1.7rem;margin:12px 0}h2{color:#7a1f2b}
+.cd{display:inline-block;border:1px solid #c9a45c;border-radius:30px;padding:8px 18px;color:#7a1f2b;background:#fffaf0}
+input{font:inherit;width:46%;padding:13px;margin:2px;border-radius:30px;border:1px solid #c9a45c;background:#fffaf0;color:#2c3a31;text-align:center}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.g button{font:700 1rem Tajawal,sans-serif;color:#2c3a31;background:#fffaf0;border:1px solid #c9a45c;border-radius:22px;padding:8px;cursor:pointer;box-shadow:0 10px 24px #5a431826;transition:transform .25s}
+.g button:hover{transform:translateY(-6px)}.g button:first-child{grid-column:1/-1;width:68%;justify-self:center}
+.g img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:16px;display:block}.g b{display:block;padding:10px 2px 4px;font-size:.9rem}
+ol{list-style:none;padding:0}li{padding:12px;margin:8px;border-radius:14px;background:#fffaf0;border:1px solid #c9a45c}
 a{display:inline-block;background:linear-gradient(120deg,#a8232f,#6d101c);border:1px solid #e8c97c;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:700}
-.s{position:fixed;top:-20px;pointer-events:none;color:#fff;animation:fall linear infinite}
-@keyframes fall{to{transform:translate(30px,110vh) rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.s{display:none}.lights i{animation:none}}
-</style></head><body><div class="lights"></div><main>
+.s{position:fixed;top:-20px;pointer-events:none;color:#c9a45c;animation:fall linear infinite}@keyframes fall{to{transform:translate(30px,110vh) rotate(360deg)}}
+@keyframes rise{from{opacity:0;translate:0 60px}}main>*:not(.g),.g>button{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
+@media(prefers-reduced-motion:reduce){.s{display:none}.bulb,main>*,.g>button{animation:none}}</style></head><body><div class="lights"></div><main>
 <img class="logo" src="logo.jpg" alt="MORO Wedding Invitations">
 <h1>🎄 فرحتكم تبدأ مع السنة الجديدة ✨</h1><p class="cd" id="cd"></p>
 <p>اكتبوا اساميكم واختاروا التصميم اللي يعجبكم</p>
 <input id="g" placeholder="اسم العريس" maxlength="20" aria-label="اسم العريس"><input id="b" placeholder="اسم العروسة" maxlength="20" aria-label="اسم العروسة">
 <div class="g"></div>
 <h2>🎁 إزاي تطلب؟</h2><ol><li>جرّب اساميكم على التصميمات</li><li>ابعتلنا اسم التصميم على إنستجرام</li><li>استلم لينك دعوتك وابعته لحبايبك</li></ol>
-<a href="https://ig.me/m/moro_wedding_invitations">اطلب دعوتك على إنستجرام</a>
-</main>
+<a href="https://ig.me/m/moro_wedding_invitations">اطلب دعوتك على إنستجرام</a></main>
 <script>
-['ليلة ملكية · Royal Bordeaux','بوابة الياسمين · Jasmine Gate','سهرة السلطان · Midnight Velvet','لؤلؤة العروس · Pearl Lace','ليالي الأندلس · Andalusian Nights','الستار الأحمر · Red Curtain','الختم الذهبي · Golden Seal','دانتيل وشرايط · Lace & Ribbons'].forEach((n,i)=>{const x=document.createElement('button');x.innerHTML=`<img src="t${i+1}.jpg" alt=""><b>${n}</b>`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
-{let w='',k=0;for(let s=0;s<4;s++){const x=s*100;w+=`<path d="M${x} 6Q${x+50} 46 ${x+100} 6" fill="none" stroke="#24493a" stroke-width="1.6"/>`;
-for(const t of [.2,.4,.6,.8]){const bx=x+100*t,by=6+80*t*(1-t),c=['#f2b73f','#b32634','#2f7d57','#f7e3a8'][k%4];
-w+=`<g transform="translate(${bx} ${by})"><rect x="-2" width="4" height="5" fill="#8a6a22"/><path class="bulb" style="color:${c};animation-delay:${(k++%5)*.35}s" fill="currentColor" d="M0 4C6 9 6 17 0 19C-6 17-6 9 0 4Z"/></g>`}
-w+=`<circle cx="${x}" cy="6" r="3" fill="#c9a45c"/>`}
-document.querySelector('.lights').innerHTML=`<svg viewBox="0 0 400 52" width="100%" aria-hidden="true">${w}<circle cx="400" cy="6" r="3" fill="#c9a45c"/></svg>`}
+["ليلة ملكية · Royal Bordeaux", "بوابة الياسمين · Jasmine Gate", "سهرة السلطان · Midnight Velvet", "لؤلؤة العروس · Pearl Lace", "ليالي الأندلس · Andalusian Nights", "الستار الأحمر · Red Curtain", "الختم الذهبي · Golden Seal", "دانتيل وشرايط · Lace & Ribbons"].forEach((n,i)=>{const x=document.createElement('button');x.style.animationDelay=(4+i*.15)+'s';x.innerHTML=`<img src="t${i+1}.jpg" alt=""><b>${n}</b>`;x.onclick=()=>location.href=`d${i+1}.html?`+new URLSearchParams({g:g.value,b:b.value});document.querySelector('.g').append(x)});
+{let w='<defs>'+[['a','#ffd27a'],['r','#d0303e'],['w','#fff4d6']].map(([i,c])=>`<radialGradient id="${i}" cx=".35" cy=".35"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".75"/></radialGradient>`).join('')+'</defs>',k=0;
+const rnd=(i)=>(Math.sin(i*91.7)*43758.5)%1;
+for(let s=0;s<3;s++){const x=s*400/3,W=400/3,y=t=>10+52*t*(1-t);
+for(let i=0;i<110;i++){const t=i/110,px=x+W*t,py=y(t),a=rnd(i+s*200)*3.14+1.57*(i%2),L=7+Math.abs(rnd(i*3))*6;
+w+=`<path d="M${px} ${py}l${Math.cos(a)*L} ${Math.sin(a)*L*.8}" stroke="${['#1d4a30','#2f6b45','#163b27'][i%3]}" stroke-width="1.3" stroke-linecap="round"/>`}
+w+=`<path d="M${x} 10Q${x+W/2} 36 ${x+W} 10" fill="none" stroke="#3a2a18" stroke-width="1"/>`;
+for(const t of [.14,.38,.62,.86]){const c=['a','r','w','a'][k%4],col={a:'#ffc45a',r:'#ff4a58',w:'#ffedc0'}[c],d=(k++%5)*.4;
+w+=`<g transform="translate(${x+W*t} ${y(t)+2})"><circle class="bulb" cy="12" r="11" fill="${col}" opacity=".35" style="filter:blur(5px);animation-delay:${d}s"/><rect x="-2.6" width="5.2" height="6" rx="1" fill="#b8924a"/><path d="M-2.5 6C-8 11-7 20 0 21C7 20 8 11 2.5 6Z" fill="url(#${c})"/><ellipse cx="-2" cy="11" rx="1" ry="2.6" fill="#fff" opacity=".8"/></g>`}
+w+=`<circle cx="${x}" cy="10" r="6" fill="#a8232f"/><circle cx="${x+W}" cy="10" r="6" fill="#a8232f"/>`}
+document.querySelector('.lights').innerHTML=`<svg viewBox="0 0 400 50" width="100%" style="overflow:visible;display:block" aria-hidden="true">${w}</svg>`}
 const left=Math.ceil((new Date(2027,0,1)-Date.now())/864e5);cd.textContent=left>0?`🎆 فاضل ${left} أيام على 2027`:'🎆 سنة جديدة سعيدة';
 for(let i=0;i<28;i++){const f=document.createElement('span');f.className='s';f.textContent='❄';f.style.cssText=`right:${Math.random()*100}%;font-size:${8+Math.random()*12}px;opacity:${.3+Math.random()*.5};animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(f)}
 </script><style id="lgc">.lg{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:30;font:700 13px sans-serif;padding:6px 12px;border-radius:20px;border:1px solid #c9a45c;background:#000b;color:#fff;cursor:pointer;margin:0;width:auto}</style>
-<script id="lg">(()=>{const D={"دعوة فرح": "Wedding Invitation", "و": "&", "برنامج السهرة": "Evening Program", "استقبال المعازيم، 7:00": "Guest reception, 7:00", "دخول العروسين، 8:00": "Couple’s entrance, 8:00", "كتب الكتاب، 8:30": "Katb El-Ketab, 8:30", "العشاء، 10:00": "Dinner, 10:00", "لحظات من حكايتنا": "Moments of our story", "صورة": "Photo", "مكان الحفل": "Venue", "افتح الخريطة": "Open map", "هتشرفونا؟": "Will you join us?", "اسمك": "Your name", "هحضر": "I will attend", "مش هقدر": "Can’t make it", "المس لفتح الدعوة": "Tap to open", "الروم: 21": "Ar-Rum: 21", "النهارده الفرح": "The wedding is today", "قاعة ام العروسه": "Om El Arousa Hall", "قاعة الفيروز": "Turquoise Hall", "قاعة اللؤلؤة": "Pearl Hall", "قاعة النخيل": "Palm Hall", "قاعة ليالي الفرح": "Layali El Farah Hall", "قاعة الأندلس": "Andalus Hall", "ياسين": "Yassin", "مريم": "Mariam", "كريم": "Karim", "سلمى": "Salma", "أحمد": "Ahmed", "نور": "Nour", "عمر": "Omar", "جنى": "Jana", "طارق": "Tarek", "فرح": "Farah", "MORO • نموذج": "MORO • Sample", "🎄 فرحتكم تبدأ مع السنة الجديدة ✨": "🎄 Your joy begins with the new year ✨", "اكتبوا اساميكم واختاروا التصميم اللي يعجبكم": "Type your names and pick a design", "اسم العريس": "Groom’s name", "اسم العروسة": "Bride’s name", "🎁 إزاي تطلب؟": "🎁 How to order", "جرّب اساميكم على التصميمات": "Try your names on the designs", "ابعتلنا اسم التصميم على إنستجرام": "Send us the design name on Instagram", "استلم لينك دعوتك وابعته لحبايبك": "Get your invitation link and share it", "اطلب دعوتك على إنستجرام": "Order on Instagram", "🎆 سنة جديدة سعيدة": "🎆 Happy New Year"};
+<script id="lg">(()=>{const D={"🎄 فرحتكم تبدأ مع السنة الجديدة ✨":"🎄 Your joy begins with the new year ✨","🎁 إزاي تطلب؟":"🎁 How to order","ليلة ملكية": "Royal Bordeaux", "بوابة الياسمين": "Jasmine Gate", "سهرة السلطان": "Midnight Velvet", "لؤلؤة العروس": "Pearl Lace", "ليالي الأندلس": "Andalusian Nights", "الستار الأحمر": "Red Curtain", "الختم الذهبي": "Golden Seal", "دانتيل وشرايط": "Lace & Ribbons", "دعوات فرح إلكترونية": "Digital wedding invitations", "طريقة الطلب": "How to order","دعوة فرح": "Wedding Invitation", "و": "&", "برنامج السهرة": "Evening Program", "استقبال المعازيم، 7:00": "Guest reception, 7:00", "دخول العروسين، 8:00": "Couple’s entrance, 8:00", "كتب الكتاب، 8:30": "Katb El-Ketab, 8:30", "العشاء، 10:00": "Dinner, 10:00", "لحظات من حكايتنا": "Moments of our story", "صورة": "Photo", "مكان الحفل": "Venue", "افتح الخريطة": "Open map", "هتشرفونا؟": "Will you join us?", "اسمك": "Your name", "هحضر": "I will attend", "مش هقدر": "Can’t make it", "المس لفتح الدعوة": "Tap to open", "الروم: 21": "Ar-Rum: 21", "النهارده الفرح": "The wedding is today", "قاعة ام العروسه": "Om El Arousa Hall", "قاعة الفيروز": "Turquoise Hall", "قاعة اللؤلؤة": "Pearl Hall", "قاعة النخيل": "Palm Hall", "قاعة ليالي الفرح": "Layali El Farah Hall", "قاعة الأندلس": "Andalus Hall", "ياسين": "Yassin", "مريم": "Mariam", "كريم": "Karim", "سلمى": "Salma", "أحمد": "Ahmed", "نور": "Nour", "عمر": "Omar", "جنى": "Jana", "طارق": "Tarek", "فرح": "Farah", "MORO • نموذج": "MORO • Sample", "🎄 فرحتكم تبدأ مع السنة الجديدة ✨": "🎄 Your joy begins with the new year ✨", "اكتبوا اساميكم واختاروا التصميم اللي يعجبكم": "Type your names and pick a design", "اسم العريس": "Groom’s name", "اسم العروسة": "Bride’s name", "🎁 إزاي تطلب؟": "🎁 How to order", "جرّب اساميكم على التصميمات": "Try your names on the designs", "ابعتلنا اسم التصميم على إنستجرام": "Send us the design name on Instagram", "استلم لينك دعوتك وابعته لحبايبك": "Get your invitation link and share it", "اطلب دعوتك على إنستجرام": "Order on Instagram", "🎆 سنة جديدة سعيدة": "🎆 Happy New Year"};
 const keep=new Map();let L='ar';try{L=localStorage.getItem('lang')||'ar'}catch(e){}
 const tr=s=>{const k=s.trim();if(D[k])return s.replace(k,D[k]);let m;
 if(m=k.match(/^فاضل (\d+) يوم و(\d+) ساعة$/))return m[1]+' days and '+m[2]+' hours to go';
@@ -51,17 +51,32 @@ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
 while(n=w.nextNode()){if(/SCRIPT|STYLE/.test(n.parentNode.nodeName)||n.parentNode.classList.contains('lg'))continue;
 if(!keep.has(n))keep.set(n,n.data);n.data=l==='en'?tr(keep.get(n)):keep.get(n)}
 document.querySelectorAll('input').forEach(i=>{i.dataset.ar=i.dataset.ar||i.placeholder;i.placeholder=l==='en'?D[i.dataset.ar]||i.dataset.ar:i.dataset.ar})}
-const btn=document.createElement('button');btn.className='lg';btn.style.left='10px';btn.onclick=e=>{e.stopPropagation();set(L==='ar'?'en':'ar');btn.textContent=L==='ar'?'EN':'AR'};set(L);btn.textContent=L==='ar'?'EN':'AR';document.body.append(btn)})();</script><style id="off">html{background:#8fc4ad}body{background:radial-gradient(circle at 50% 0,#b9dfce,#83bba3 70%);color:#0d261c}
-h1,h2{color:#6e0f19}.cd{color:#0f3b28;background:#e4f4ec}
-.lights{border-top-color:#0f3b28}.lights i:nth-child(3n+1){background:#2f8a57;color:#2f8a57}
-.logo{box-shadow:0 8px 24px #0003}
-input{background:#fff;color:#0d261c}
-.g button{background:#e4f4ec;color:#0d261c;box-shadow:0 8px 20px #6b552522}
-li{background:#e4f4ec;border:1px solid #8a6a22}
-.s{color:#fff}</style><style id="rise">@keyframes rise{from{opacity:0;translate:0 60px}}main>*:not(.g),.g>button{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}main>:nth-child(1){animation-delay:0.00s}main>:nth-child(2){animation-delay:0.15s}main>:nth-child(3){animation-delay:0.30s}main>:nth-child(4){animation-delay:0.45s}main>:nth-child(5){animation-delay:0.60s}main>:nth-child(6){animation-delay:0.75s}main>:nth-child(7){animation-delay:0.90s}main>:nth-child(8){animation-delay:1.05s}main>:nth-child(9){animation-delay:1.20s}main>:nth-child(10){animation-delay:1.35s}main>:nth-child(11){animation-delay:1.50s}.g>button:nth-child(1){animation-delay:0.90s}.g>button:nth-child(2){animation-delay:1.08s}.g>button:nth-child(3){animation-delay:1.26s}.g>button:nth-child(4){animation-delay:1.44s}.g>button:nth-child(5){animation-delay:1.62s}.g>button:nth-child(6){animation-delay:1.80s}.g>button:nth-child(7){animation-delay:1.98s}@media(prefers-reduced-motion:reduce){main>*,.g>button{animation:none}}.g button,.cd,input{border-color:#8a6a22}html{background:#d5d7da}body{background:linear-gradient(to top,#9a9ea4 0,#c9ccd0 35%,#e9eaec 70%,#fff 100%);color:#26282c}input,.g button,.cd,li{background:#ffffffd9;color:#26282c;border-color:#8b8f96}.s{color:#9ea4ad}.logo{box-shadow:0 8px 24px #0004}.g{display:flex;flex-direction:column;gap:30px;padding:8px}.g button{width:66%;align-self:flex-start;rotate:5deg}.g button:nth-child(even){align-self:flex-end;rotate:-5deg}.g{gap:22px}.g button,.g button:nth-child(even){width:100%;align-self:center;rotate:none;border-radius:50%;aspect-ratio:16/10;padding:7px;position:relative;overflow:hidden;border-width:2px}.g img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:50%;margin:0}.g button b{position:absolute;bottom:12%;left:50%;translate:-50% 0;white-space:nowrap;background:#fffffff0;color:#26282c;border-radius:30px;padding:5px 14px;font-size:.85rem}.g button,.g button:nth-child(even){width:68%;aspect-ratio:10/16}.g button,.g button:nth-child(even){width:78%;aspect-ratio:5/6;border-radius:34%}.g img{border-radius:32%}.g{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0}.g button,.g button:nth-child(even){width:100%;aspect-ratio:auto;border-radius:22px;padding:8px;border-width:1px;rotate:none}.g button:first-child{grid-column:1/-1;width:68%;justify-self:center}.g img{width:100%;height:auto;aspect-ratio:9/14;object-fit:cover;border-radius:16px}.g button b{position:static;translate:none;display:block;background:none;white-space:normal;padding:10px 2px 4px;font-size:.9rem}</style><style id="taste">html{background:#f3ead9}body{background:radial-gradient(circle at 50% 0,#fffaf0,#f3ead9 55%,#e9dcc2);color:#2c3a31}
-h1{color:#1f4636}h2{color:#7a1f2b}.cd{color:#7a1f2b;background:#fffaf0;border-color:#c9a45c}
-input,li,.g button{background:#fffaf0;color:#2c3a31;border-color:#c9a45c}
-.g button{box-shadow:0 10px 24px #5a431826}.s{color:#c9a45c}
-.lights{display:block;border:0;max-width:640px;margin:auto;overflow:visible}
-.bulb{filter:drop-shadow(0 0 5px currentColor);animation:bl 1.6s infinite alternate}@keyframes bl{to{opacity:.45}}
-@media(prefers-reduced-motion:reduce){.bulb{animation:none}}</style></body></html>
+const btn=document.createElement('button');btn.className='lg';btn.style.left='10px';btn.onclick=e=>{e.stopPropagation();set(L==='ar'?'en':'ar');btn.textContent=L==='ar'?'EN':'AR'};set(L);btn.textContent=L==='ar'?'EN':'AR';document.body.append(btn)})();</script><style id="palace">html{background:#0b1f4d}body{background:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(bg.jpg) center top/cover;animation:focus 3s ease-out both}
+@keyframes focus{0%,30%{filter:blur(18px);transform:scale(1.08)}100%{filter:none;transform:none}}
+main>*:not(.g){animation-delay:3s}.lg{animation:rise .6s 3s backwards}
+main{padding-bottom:24px}
+h1,main>p:not(.cd){color:#fff;text-shadow:0 2px 8px #000c}
+.g{background:#fffaf0d9;padding:12px;border-radius:26px;backdrop-filter:blur(6px)}
+h2{background:#fffaf0e6;border-radius:30px;padding:10px}.s{color:#fff}
+.g{animation:rise .9s 3.8s backwards;margin-top:36vh}.logo{width:150px}h1{font-size:1.35rem}main>p:not(.cd){background:#0b1f4db3;border-radius:30px;padding:8px 12px}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}</style><style id="solo">#gate{position:fixed;inset:0;z-index:25;perspective:1300px;pointer-events:none;direction:ltr;display:flex}
+#gate div{flex:1;transition:transform 3.2s cubic-bezier(.6,0,.25,1),opacity 1s 2.4s}#gate svg{width:100%;height:100%}#gate div:first-child{transform-origin:left}#gate div:last-child{transform-origin:right}
+#gate.open div:first-child{transform:rotateY(-105deg);opacity:0}#gate.open div:last-child{transform:rotateY(105deg);opacity:0}
+body::before{animation:none;filter:none;transform:scale(var(--z,1));transform-origin:50% 62%}
+main>*:not(.g),.lg{animation-delay:1.8s}
+.g{display:block;background:none;backdrop-filter:none;border:0;padding:0;margin-top:24px;animation:none}
+.g button,.g button:first-child{display:block;width:58%;max-width:300px;margin:0 7% 30vh auto;background:none;border:0;box-shadow:none;padding:0;color:#fff;animation:none;opacity:0;translate:0 90px;transition:opacity .9s,translate .9s}
+.g button:nth-child(even){margin:0 auto 30vh 7%}.g button.in{opacity:1;translate:0 0}
+.g img{border:2px solid #e8c97c;border-radius:130px 130px 18px 18px;box-shadow:0 18px 40px #000a}
+.g b{display:inline-block;margin-top:8px;padding:6px 16px;border-radius:30px;background:#0b1f4dcc;color:#fff}</style>
+<div id="gate"><div></div><div></div></div>
+<script>(()=>{function iron(c,c2){let p=`<rect x="4" y="0" width="192" height="800" fill="none" stroke="${c}" stroke-width="7"/>`;
+for(let x=26;x<195;x+=24){const top=190-(x/195)*130;p+=`<path d="M${x} ${top}V800" stroke="${c}" stroke-width="5"/><path d="M${x} ${top-22}l7 16-7 10-7-10z" fill="${c2}"/>`}
+p+=`<path d="M0 190Q110 180 200 40" fill="none" stroke="${c2}" stroke-width="6"/>`;
+for(const y of [250,560,700])p+=`<path d="M4 ${y}H196" stroke="${c}" stroke-width="7"/>`;
+for(let x=26;x<170;x+=48)p+=`<path d="M${x} 400c-30-60 50-70 40-20s-40 10-10 0M${x} 400c30 60-40 80-40 30s40-20 16-6" fill="none" stroke="${c2}" stroke-width="3.5"/>`;
+p+=`<circle cx="200" cy="405" r="34" fill="${c}" stroke="${c2}" stroke-width="5"/>`;return `<svg viewBox="0 0 200 800" preserveAspectRatio="none">${p}</svg>`};const gate=document.getElementById('gate'),s=iron('#17130f','#d9a94f');gate.children[0].innerHTML=s;gate.children[1].innerHTML=s;gate.children[1].firstChild.style.transform='scaleX(-1)';
+setTimeout(()=>gate.classList.add('open'),1000);
+const io=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.15});document.querySelectorAll('.g>button').forEach(b=>io.observe(b));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let c=0;(function m(){c+=(scrollY/Math.max(1,document.body.scrollHeight-innerHeight)-c)*.06;document.body.style.setProperty('--z',1+c*.14);requestAnimationFrame(m)})()}})();</script></body></html>
